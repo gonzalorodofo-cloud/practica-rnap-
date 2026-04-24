@@ -1,2 +1,5 @@
 # practica-rnap-
 Actividad_Asincrona
+Implementar el algoritmo del perceptrón original de Rosenblatt (con función escalón como activación) para aprender la compuerta AND. Mostrar la evolución de los pesos en cada época, verificar la convergencia y calcular la ecuación de la frontera de decisión final.
+
+Construir una red neuronal multicapa completa que clasifique las tres especies del dataset Iris. Incluir: normalización de datos, ReLU en capas ocultas, softmax en la salida, entrenamiento con cross-entropy y evaluación con accuracy. Y esta debe contener la función def predecir(self, X): return np.argmax(self.forward(X), axis=1)
